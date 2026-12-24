@@ -345,20 +345,119 @@ nav a:hover {
     }
 }
 
-@media screen and (max-width:750px) {
-    .project-container {
+
+/* Mobile Responsive Design */
+@media screen and (max-width: 750px) {
+
+    /* Main container */
+    .main-container {
         grid-template-columns: 1fr;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    /* Sidebar */
+    .sidebar {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: auto;
+        position: static;
+        padding: 25px;
+        gap: 20px;
+    }
+
+    /* Profile section */
+    .profile {
+        width: 100%;
+        text-align: center;
+    }
+
+    .profile img {
+        height: 130px;
+        width: 130px;
+    }
+
+    .profile h2 {
+        margin-top: 10px;
+    }
+
+    /* Contact section */
+    .contact {
+        width: 100%;
+        max-width: 350px;
+        margin-top: 5px;
+        text-align: center;
+    }
+
+    /* Social section */
+    .social {
+        width: 100%;
+        margin-top: 0;
+        text-align: center;
+    }
+
+    .social img {
+        margin: 0 10px;
+    }
+
+    /* Main content */
+    .main-content {
+        padding: 25px;
+    }
+
+    /* Navigation */
+    #navigation {
+        margin: -25px -25px 20px;
+        padding: 20px 10px;
     }
 
     #navigation nav {
-        /* Adjust nav for smaller screens */
         justify-content: center;
         flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    /* Portfolio projects */
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Small mobile screens */
+@media screen and (max-width: 400px) {
+
+    .main-container {
+        padding: 10px;
     }
 
     .sidebar {
-        display: flex;
-        justify-content: center;
-        gap: 40px;
+        padding: 20px 15px;
+    }
+
+    .main-content {
+        padding: 18px;
+    }
+
+    #navigation {
+        margin: -18px -18px 20px;
+    }
+
+    #navigation nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 0.85rem;
+    }
+
+    .heading {
+        font-size: 1.6rem;
+    }
+
+    .content {
+        font-size: 0.9rem;
     }
 }
